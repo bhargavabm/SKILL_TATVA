@@ -1,0 +1,16 @@
+#institutions .split{grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:start}
+#enquiry{padding:clamp(16px,2.5vw,32px);border-radius:24px;background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff26;box-shadow:inset 0 1px #ffffff15,0 20px 52px #01081830;backdrop-filter:blur(24px);display:grid;gap:18px;color:white;color-scheme:dark;min-width:0}
+#enquiry :is(label){font-size:15px;font-weight:600}
+#enquiry :is(input:not([type=checkbox]),textarea){display:block;width:100%;min-width:0;background:#05162b91;border:1px solid #ffffff40;border-radius:11px;padding:11px 12px;line-height:1.35;font-family:inherit;font-size:16px;color:white;margin-top:6px}
+#enquiry ::placeholder{color:#aabbd1}
+#enquiry :focus-visible{outline:2px solid #ff9445;outline-offset:3px}
+#enquiry textarea{resize:vertical}
+#enquiry .name-line{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#changeName{color:#ffab69;border:0;background:none;font-weight:600;font-size:14px;padding:0}
+#enquiry .phone-line{display:grid;grid-template-columns:95px minmax(0,1fr);gap:12px}
+#enquiry input[type=checkbox]{width:18px;height:18px;margin:0}
+#enquiry input:disabled{opacity:.4}
+#enquiry .small{margin:0;line-height:1.45}
+#enquiryStatus:empty{display:none}
+@media(max-width:850px){#institutions .split{grid-template-columns:minmax(0,1fr);gap:24px}}
+#enquiry .phone-line label{min-width:0}

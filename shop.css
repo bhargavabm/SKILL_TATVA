@@ -1,0 +1,61 @@
+#sandbox{text-align:center;padding:7px;background:#ffdcbf;color:#0a1931;font-size:14px}
+#sandbox a{text-decoration:underline}
+#details{align-items:start;scroll-margin-top:60px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#details h2{font-size:clamp(32px,4vw,56px);overflow-wrap:anywhere}
+#details .row div,#details .small,#shop small,#shop p{color:var(--quiet)}
+#details .row div{margin-top:4px}
+#photo,.blank{aspect-ratio:1.85}
+#photo{margin-bottom:22px;background:var(--glass);border-radius:24px;border:1px dashed var(--line);overflow:hidden}
+#photo img{display:block;width:100%;height:100%;object-fit:contain}
+#options h2{font-size:clamp(24px,2.6vw,36px);letter-spacing:-.04em}
+#shop{width:min(94vw,760px);max-width:94vw;max-height:91dvh;padding:clamp(16px,3vw,32px);background:var(--panel);color:var(--ink);border-radius:26px;border:1px solid var(--line);box-shadow:0 24px 90px #04133166,inset 0 1px #ffffff46;overflow-wrap:anywhere;overscroll-behavior:contain;font:16px/1.5 Arial,sans-serif}
+#shop::backdrop{background:#05142ba3;backdrop-filter:blur(10px)}
+#shop h2{font-size:clamp(25px,4vw,36px);margin:4px 0;letter-spacing:-.045em}
+#shop h3{margin:6px 0;font-size:23px}
+.shophead,.between,.pick,.stepper{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.shophead{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
+#shop .between{flex-wrap:wrap;margin:10px 0}
+#shop .piece,.pick{display:block;padding:15px;border-radius:16px;background:var(--glass);border:1px solid var(--line);margin:10px 0}
+#options .pick{display:flex;overflow-wrap:anywhere}
+.pick small{display:block;font-weight:400;color:var(--quiet)}
+#shop label,#options label{font-weight:600;font-size:15px;display:block}
+#shop :is(input:not([type=radio],[type=checkbox]),select,textarea),#options :is(select,input[type=number]){
+ display:block;width:100%;min-width:0;color:var(--ink);background:var(--solid);border:1px solid var(--line);border-radius:12px;font:16px/1.35 Arial,sans-serif;padding:12px;margin:5px 0 12px}
+#options input[type=number]{width:82px;flex:none;margin:0}
+#shop textarea{min-height:100px;resize:vertical}
+#shop button,#options .btn{font:600 15px/1.3 Arial,sans-serif;padding:12px 17px;border-radius:24px;margin:4px 6px 4px 0}
+#shop .soft,#shop .stepper button{background:var(--solid);color:var(--ink);border:1px solid var(--line)}
+#shop .stepper{gap:6px}
+#shop .stepper button{min-width:36px;padding:8px;margin:0}
+#shop button:disabled,#options :disabled{cursor:not-allowed;opacity:.5}
+#shop button:hover:not(:disabled),#options .pick:has(:checked){box-shadow:0 0 0 1px var(--orange)}
+#shop :focus-visible,#options :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+#shop .fields,.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+#shop .metrics .piece{margin:0}
+#shop .wide{grid-column:1/-1}
+#shop .tabs{margin-bottom:20px}
+#shop .pre{white-space:pre-wrap}
+#shopError:empty{display:none}
+#shopError,#configError{font-weight:600}
+.timeline{padding-left:20px;list-style:none}
+.timeline li{border-left:2px solid var(--line);color:var(--quiet);padding:6px 0 6px 20px;position:relative}
+.timeline li:before{content:'';position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--quiet)}
+.timeline li.done{border-color:var(--orange);font-weight:bold;color:var(--ink)}
+.timeline li.done:before{background:var(--orange)}
+#ryDash .rytop{flex-wrap:wrap}
+#ryDash .rytop button.adminLaunch{font:600 14px Arial,sans-serif;border:1px solid #ffffff50;padding:9px 13px}
+#ryDash .panel button[aria-pressed=true]{background:var(--ink);color:var(--base)}
+#ryDash .panel button{margin:3px}
+@media(max-width:850px){#details{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){#shop .fields{grid-template-columns:minmax(0,1fr)}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}#options{padding:17px}#shop .piece{padding:12px}#shop .tabs button{font-size:13px;padding:9px 12px}#ryDash .rytop .identity{min-width:90px}}
+@media(prefers-reduced-motion:no-preference){.processing:before{display:inline-block;content:'';width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--orange);border-radius:50%;animation:rySpin .7s linear infinite;margin-right:8px}#pieces .pick,#screen{animation:ryShow .2s ease-out}}
+@keyframes rySpin{to{transform:rotate(360deg)}}
+@keyframes ryShow{from{opacity:.25;transform:translateY(-4px)}}
+#options .pick{flex-wrap:wrap}
+#options .stepper{gap:5px}
+#options .stepper button{padding:6px;border-radius:10px;min-width:32px;background:var(--solid);color:var(--ink);border:1px solid var(--line)}
+#options .stepper input{width:68px;padding:8px;text-align:center}
+#options .pick label{flex:1 1 145px}
+#ryDash .rytop .adminLaunch{order:1}
+@media(max-width:650px){#ryDash .rytop .adminLaunch{flex-basis:100%}}

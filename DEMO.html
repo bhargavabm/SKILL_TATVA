@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SKILL TATVA · Demo controls</title>
+<style>body{background:#0a1931;color:white;font:17px/1.6 system-ui;margin:10vh auto;width:min(90%,620px)}b{color:#ff8535}button{font:inherit;cursor:pointer;background:#ff8535;color:#09182c;border:none;border-radius:25px;padding:10px 20px;margin:6px}</style>
+<b>SKILL TATVA / LOCAL DEMO</b><h1>Try both sides of an order.</h1>
+<p>Use fictional details. This demo saves sample records in this browser only. It never connects to your Supabase account, charges money or sends email.</p>
+<p>Choose Sign in → Sign in as demo customer. Add a kit and complete checkout. Open Account → Admin dashboard to update the order, then check My Orders.</p>
+<button id="start">Start local demo</button><button id="exit">Exit to connected site</button><button id="clearDemo">Reset demo data</button>
+<p id="note"></p><script>
+document.getElementById('start').onclick=()=>{sessionStorage.ryLocal='yes';location.href='index.html'};
+document.getElementById('exit').onclick=()=>{sessionStorage.removeItem('ryLocal');sessionStorage.removeItem('ryUser');location.href='index.html'};
+document.getElementById('clearDemo').onclick=()=>{if(confirm('Delete all local demo orders, addresses, enquiries and changes?')){for(const k of ['ry8.sandbox','ry8.demoBag'])localStorage.removeItem(k);sessionStorage.removeItem('ryUser');document.getElementById('note').textContent='Demo reset.'}}
+</script></html>

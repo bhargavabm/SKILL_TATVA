@@ -1,0 +1,39 @@
+/* SKILL TATVA · shared navigation and media surfaces */
+.logo{white-space:nowrap;letter-spacing:-.045em}
+:root{--mist:rgba(251,253,255,.67);--rim-lit:#ffffffba;--ambient:#81bafa40}
+:root[data-theme=dark]{--mist:rgba(17,31,50,.7);--rim-lit:#ffffff21;--ambient:#3273b339}
+header{background:var(--mist);backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);box-shadow:inset 0 -1px var(--line),0 5px 28px #071c3510}
+.nav #appearance,.nav #cartButton,.nav #menu,.nav #themeToggle{
+ border:1px solid var(--line);background:var(--glass);box-shadow:inset 0 1px var(--rim-lit);border-radius:28px}
+@media(max-width:830px){.nav #appearance{background:var(--panel);border-radius:18px}}
+@media(max-width:400px){.nav .logo{font-size:14px}.nav #cartButton,.nav #login,.nav #menu{padding:5px}.nav>div{gap:3px}}
+@media(max-width:340px){.nav .logo{font-size:12px}.nav #cartButton,.nav #login{font-size:11px}}
+@media(prefers-reduced-motion:no-preference){
+ #plex-experience{height:232vh;height:232svh}
+}
+#plex-experience{background:radial-gradient(ellipse at 80% 35%,#1c4878 0,transparent 54%),radial-gradient(ellipse at 36% 78%,#482d265e,transparent 50%),#071427}
+#live3d{background:radial-gradient(ellipse at 47% 40%,#fff,#e4ecf6 85%);border:1px solid #ffffffa6;box-shadow:0 15px 60px #0208134a,inset 0 1px white}
+#plex-experience .live-tools,#plex-experience .plex-controls .btn,#plex-experience .live-tools button{
+ backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);
+ color:white;background:#ffffff14;border:1px solid #ffffff35;box-shadow:inset 0 1px #ffffff1a,0 5px 22px #040c1b20}
+#plex-experience .live-tools{border-radius:26px;padding:7px 14px 7px 7px;font-size:13px;background:linear-gradient(110deg,#f4f8ff1c,#07182b6b)}
+#plex-experience .live-tools input{min-width:54px;flex:1 1 85px;accent-color:var(--orange)}
+#plex-experience .live-tools button,#plex-experience .plex-controls button{border-radius:30px;line-height:1.25}
+#plex-experience #play3d{background:var(--orange);color:#071427;border-color:transparent}
+#plex-experience .btn:enabled:hover{border-color:#ff954a;box-shadow:0 0 0 1px #ff954a}
+#plex-experience .plex-progress,#plex-bar{border-radius:4px}
+#plex-experience a[download]{display:inline-block;font-size:14px;color:#e3efff;text-decoration:underline;text-underline-offset:4px}
+#training{position:relative;isolation:isolate}
+#training:before{content:'';position:absolute;inset:4% 0 0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 28% 48%,var(--ambient),transparent 57%),radial-gradient(ellipse at 80% 57%,#ff7a0021,transparent 55%)}
+#training .rtShelf,#rtLesson,#rtRobots,#rtTopic{
+ background:linear-gradient(130deg,#ffffff0a,transparent),var(--mist);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%);box-shadow:inset 0 1px var(--rim-lit),0 14px 36px #09172910;border:1px solid var(--line)}
+#rtRobots{border-radius:28px;padding:4px;gap:3px}
+#rtRobots button:not([aria-pressed=true]){background:transparent;border-color:transparent}
+#rtRobots button:not([aria-pressed=true]):hover{background:var(--glass)}
+#rtPlayer button span{background:#0817299c;border:1px solid #ffffff72;color:white;backdrop-filter:blur(17px) saturate(165%);-webkit-backdrop-filter:blur(17px) saturate(165%)}
+#rtPlayer button:hover span{background:var(--orange);color:var(--navy)}
+#rtLink{display:inline-flex;align-items:center;padding:9px 16px;border:1px solid var(--line);background:var(--glass);border-radius:30px;text-decoration:none;font-size:14px}
+#rtList button[aria-pressed=true]{background:var(--glass);box-shadow:inset 3px 0 var(--orange)}
+@media(max-width:760px){#plex-experience .live-tools{padding:5px 9px;gap:6px;border-radius:16px}#plex-experience .live-tools input{flex-basis:100%}#rtRobots{border-radius:20px}#rtRobots button{padding-inline:10px}}
+@media(max-height:720px) and (max-width:760px){#live3d{max-height:32svh}#plex-experience .plex-sticky{gap:6px;padding-block:8px}#plex-experience .live-tools{margin-top:5px}}
+@media(prefers-reduced-transparency:reduce){header,#rtLesson,#training .rtShelf,#rtRobots,#rtTopic{background:var(--solid);backdrop-filter:none}#plex-experience .live-tools{background:#102644}}
